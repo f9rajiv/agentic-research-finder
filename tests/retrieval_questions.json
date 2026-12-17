@@ -1,0 +1,75 @@
+[
+  {
+    "question": "radio astronomy research with telescopes",
+    "expected_ids": ["astron-jive-summer-research", "camk-summer-student-program"]
+  },
+  {
+    "question": "particle physics summer school",
+    "expected_ids": ["ifj-pan-ppss", "desy-summer-student", "lip-internship-program", "igfae-summer-fellowships"]
+  },
+  {
+    "question": "machine learning research internship",
+    "expected_ids": ["cactus-internship", "eth-ssrf", "insait-surf", "simula-internships", "inesc-tec-summer-internships", "max-planck-cs-internships", "helsinki-cs-summer-internships"]
+  },
+  {
+    "question": "cancer research lab placement",
+    "expected_ids": ["cnio-summer-training", "amgen-scholars-karolinska"]
+  },
+  {
+    "question": "fluid dynamics and aerospace",
+    "expected_ids": ["vki-short-training-programme"]
+  },
+  {
+    "question": "quantum science programme for bachelor students",
+    "expected_ids": ["mcqst-summer-bachelor-program", "igfae-summer-fellowships", "tyndall-summer-fellowship"]
+  },
+  {
+    "question": "lasers and photonics",
+    "expected_ids": ["icfo-summer-fellows", "eli-beamlines-internships", "eli-alps-internships"]
+  },
+  {
+    "question": "heart disease research",
+    "expected_ids": ["cnic-cicerone"]
+  },
+  {
+    "question": "studying earthquakes",
+    "expected_ids": ["dias-geophysics-summer-studentship"]
+  },
+  {
+    "question": "statistics or mathematics summer project",
+    "expected_ids": ["stor-i-summer-research-programme", "lms-undergraduate-research-bursaries"]
+  },
+  {
+    "question": "renewable energy and smart grids",
+    "expected_ids": ["phaethon-summer-internship", "kios-urop", "uio-energy-environment-summer-projects"]
+  },
+  {
+    "question": "working at CERN in the summer",
+    "expected_ids": ["cern-summer-student", "cern-openlab-summer-student", "hip-cern-summer-trainees"]
+  },
+  {
+    "question": "astronomy internship",
+    "countries": ["Netherlands"],
+    "expected_ids": ["leaps-leiden-esa-summer", "astron-jive-summer-research"]
+  },
+  {
+    "question": "astronomy and astrophysics research internship",
+    "expected_ids": ["mpia-summer-internship", "eso-summer-research", "leaps-leiden-esa-summer", "camk-summer-student-program"]
+  },
+  {
+    "question": "infectious diseases and immunology",
+    "expected_ids": ["mpiib-international-summer-internship", "pasteur-amgen-scholars"]
+  },
+  {
+    "question": "internship at a Max Planck institute",
+    "expected_ids": ["cactus-internship", "max-planck-cs-internships", "mpia-summer-internship", "mpipks-biological-physics-internship", "mpiib-international-summer-internship", "max-planck-matter-to-life-uro"]
+  },
+  {
+    "question": "law and human rights internship",
+    "expected_ids": []
+  },
+  {
+    "question": "cooking classes for beginners",
+    "expected_ids": []
+  }
+]

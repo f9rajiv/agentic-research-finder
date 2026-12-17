@@ -1,0 +1,128 @@
+QUICK DEMO: one message to the whole system
+Run on 2026-12-18. Optional features: programme search (embedding model): on; reranker: on; input check (guardrail model): on; own OpenAlex key: on
+
+> I am a master's student in astronomy at the University of Oulu. I am from Nepal and I live in Finland on a student residence permit. I am interested in radio astronomy and pulsars, and I know Python. Find research internships for me in Germany.
+[tools called: save_student_profile, full_search] [164 s]
+
+YOUR RANKED RESULTS
+Built on 2026-12-18 from stored data. No web page was read for this report.
+Profile used: nationality: Nepal; lives in: Finland; permit: student permit; university: University of Oulu; degree level: master; field: astronomy; interests: radio astronomy, pulsars; skills and projects: Python; wants to go to: Germany
+If something in the profile is wrong, tell me and the results will be checked again.
+
+PROGRAMMES, BEST FIRST (3)
+
+1. MPIA Student Summer Internship
+Max Planck Institute for Astronomy (MPIA), Heidelberg, Germany
+Eligibility: a permit is needed | Fit: partial | Status: open
+Deadline: 2027-01-14 (confirmed, 2027 round), 27 days left
+Next: Apply by 2027-01-14 (27 days left). A permit is needed, so start with that early.
+Link: https://www.mpia.de/en/careers/internships/summer
+Last checked: 2026-12-15
+
+3. ESO Summer Research Programme
+European Southern Observatory (ESO), Garching, Germany
+Eligibility: a permit is needed | Fit: partial | Status: open
+Deadline: 2027-01-31 (confirmed, 2027 round), 44 days left
+Next: Apply by 2027-01-31 (44 days left). A permit is needed, so start with that early.
+Link: https://eso.org/summerresearch
+Last checked: 2026-12-15
+
+2. ESA Student Internship Programme
+European Space Agency (ESA)
+Eligibility: unclear | Fit: partial | Status: none advertised
+Deadline: none published
+Next: No call is advertised. Check the official page, or ask the institute whether it takes students. First clear up the open eligibility point.
+Link: https://www.esa.int/About_Us/Careers_at_ESA/Student_Internships2
+Last checked: 2026-12-15
+
+DETAILS FOR THE TOP 3
+
+1. MPIA Student Summer Internship
+What it is: A full-time astronomy research internship at the Max Planck Institute for Astronomy in Heidelberg, lasting up to three months, typically in the summer. You would work on-site in an MPIA research group and receive a monthly stipend plus travel support. Programming skills are considered in selection, so your Python background is relevant.
+Suited for: A master's student in astronomy who is comfortable with programming and wants a funded, on-site astronomy internship in Germany.
+Eligibility: a permit is needed. The programme is open to applicants from anywhere in the world; its extra conditions apply only to bachelor's students from outside the EU, which you are not, so you are inside its limits. As a non-EU citizen studying abroad, a residence title of up to six months for a study-related internship under EU Directive 2016/801 is needed, and you must apply for it.
+Official source: https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Sonstige/sonstige-node.html
+Fit: partial, rank 2 of 3. This is a full-time astronomy research internship and your Python is one of the programming skills it considers. Your radio astronomy and pulsar interests are not named in the description, so you would rely on the range of MPIA groups.
+Matches: "astronomy" with "astronomy research internship"; "Python" with "Programming skills are considered in selection"
+Missing: radio astronomy; pulsars
+Dates: Applications are open until 2027-01-14.
+Watch out: Not open to people who already have a master's degree from 2025 or earlier or who are already in a PhD programme.
+Watch out: Applicants from other majors must explain their preparation; bachelor's students from outside the EU face extra conditions, but as a master's student this may not apply to you.
+Watch out: You are not eligible if you already have a master's degree from 2025 or earlier or are already in a PhD programme.
+Watch out: The description does not name your radio astronomy or pulsar interests, so if no MPIA group works on them you may end up in a less fitting project.
+Plan:
+Step 1: Contact the German mission in Finland early about the residence title for a study-related internship, as the deadline is close and you need the permit.
+Step 2: Check the official page for which MPIA groups have summer projects in radio astronomy or pulsars and shortlist the ones that fit.
+Step 3: Prepare your CV and a motivation letter that point to your astronomy master's studies and your Python, and explain how they fit the group you choose.
+Step 4: Submit the application before the deadline shown in the report.
+
+3. ESO Summer Research Programme
+What it is: A six-week astronomy and astrophysics research programme at ESO Headquarters in Garching, Germany, with lectures and a mini-workshop. You would join one of the research projects on topics such as planets, galaxies or cosmology. The programme is fully funded with travel, a shared apartment, and a living allowance.
+Suited for: A master's student in astronomy or physics who has programming and data analysis skills and wants a fully funded summer research experience in Europe.
+Eligibility: a permit is needed. Applicants from any country may apply; the priority for ESO Member States, Australia and Chile is a preference, not a limit, so you are inside the programme's limits. As a non-EU citizen studying abroad, a residence title of up to six months for a study-related internship under EU Directive 2016/801 is needed, and you must obtain any required visa yourself, as the programme gives no visa support.
+Official source: https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Sonstige/sonstige-node.html
+Fit: partial, rank 1 of 3. You study astronomy and your Python fits the programming and data analysis this programme asks for. The listed topics are planets, galaxies and cosmology, so there is no explicit radio astronomy or pulsar focus.
+Matches: "astronomy" with "astronomy and astrophysics research projects"; "Python" with "programming and data analysis"
+Missing: radio astronomy; pulsars
+Dates: Applications are open until 2027-01-31.
+Watch out: No visa support is provided; you must obtain any required visa yourself.
+Watch out: Priority goes to applicants from ESO Member States, Australia, and Chile, so as a non-priority-country applicant your chances may be lower.
+Watch out: The degree level is not explicitly stated on the page; it is inferred from the note that PhD students are excluded.
+Watch out: ESO gives no visa support, so if you are too late to get the permit the application fails.
+Watch out: You are not in the priority group of ESO Member States, Australia or Chile, so your chances may be lower.
+Plan:
+Step 1: Check with the German mission in Finland what you need for a residence title for the internship, since ESO gives no visa support.
+Step 2: Check whether any of the listed ESO projects touch radio astronomy or pulsars, and if not be ready to say openly that you are new to those areas while you join a planets, galaxies or cosmology project.
+Step 3: Prepare a CV and motivation letter that point to your astronomy master's, your Python and any data analysis experience you have.
+Step 4: Submit the application before the deadline shown in the report.
+
+2. ESA Student Internship Programme
+What it is: A three to six month internship at an ESA site in fields such as space science, software, engineering and others. You would work on-site at one of ESA's locations, though the specific site is not stated on the page. No application dates are currently advertised.
+Suited for: A master's student in a technical or scientific field who is a citizen of an ESA Member or Associate State, and who wants an internship in space-related research.
+Eligibility: unclear. The programme is limited to citizens of ESA Member States, Associate Members, European Cooperating States or Canada, and the exact list is given only in the footer of each vacancy, so it cannot be told from your profile whether Nepal is on it. The country is also not stated, so the official immigration rules could not be checked.
+Programme page: https://www.esa.int/About_Us/Careers_at_ESA/Student_Internships2
+Fit: partial, rank 3 of 3. Your Python links to the software work ESA offers, but its listed fields are broad and do not name astronomy, radio astronomy or pulsars. This is only a loose match for what you want to work on.
+Matches: "Python" with "software"
+Missing: radio astronomy; pulsars
+Dates: No application dates are published on the official page.
+Watch out: You must be a citizen of an ESA Member State, Associate Member, European Cooperating State, or Canada; the exact list is in the footer of each vacancy.
+Watch out: The 2027 call has most likely already closed, and the page gives no exact next dates.
+Watch out: The page does not name a specific ESA site or state the funding amount.
+Watch out: You may be ineligible if Nepal is not in the ESA citizen list for the site you want.
+Watch out: The 2027 call has most likely closed and no next dates are published.
+Plan:
+Step 1: Check whether Nepal is in the citizenship list in the footer of an ESA vacancy, as that decides your eligibility.
+Step 2: Watch the official page for the next vacancy call, which usually opens around November.
+Step 3: If eligible, prepare a CV and motivation letter pointing to your Python, and say openly that your radio astronomy and pulsar interests are not in the listed fields.
+
+RESEARCHERS, BEST FIRST (3)
+
+R2. M. Krämer
+Max Planck Institute for Radio Astronomy (DE), University of Manchester (GB)
+Fit: strong, rank 1 of 3. You study astronomy and you are interested in radio astronomy and pulsars, and all of these line up directly with this researcher's work on pulsar timing and radio observations.
+Works on: M. Krämer is affiliated with the Max Planck Institute for Radio Astronomy in Germany and the University of Manchester. He works on pulsar timing, nanohertz gravitational-wave detection, and the use of radio observations to probe relativistic orbital effects. His recent work focuses on detecting gravitational waves from pulsar timing residuals and measuring orbital deformations in pulsar systems.
+Next: No position is advertised. Email the researcher, say which of their recent works interests you, and ask whether they take students.
+Profile: https://openalex.org/A5003133702
+
+R1. Paulo C. C. Freire
+Max Planck Institute for Radio Astronomy (DE)
+Fit: strong, rank 2 of 3. You study astronomy and you are interested in pulsars, and this researcher works on pulsar timing at a radio astronomy institute. Python is not listed among the topics here.
+Works on: Paulo C. C. Freire at the Max Planck Institute for Radio Astronomy in Germany works on pulsar timing and tests of gravitational theory, including precision timing of individual pulsars and characterisation of pulsar systems. His recent work includes constraints on modified gravity from pulsar timing and studies of multi-object pulsar systems.
+Next: No position is advertised. Email the researcher, say which of their recent works interests you, and ask whether they take students.
+Profile: https://openalex.org/A5089004860
+
+R3. Andrea E. Santangelo
+University of Tübingen (DE), Chinese Academy of Sciences (CN)
+Fit: strong, rank 3 of 3. You study astronomy and you are interested in pulsars, and this researcher does work on X-ray pulsars. The focus is high-energy observations, so your radio astronomy interest is not directly covered.
+Works on: Andrea E. Santangelo is based at the University of Tübingen and the Chinese Academy of Sciences. Her recent work focuses on X-ray and gamma-ray observations of neutron stars and accreting systems, including studies of X-ray pulsar emission geometry and transient bright flares. While she works with pulsars, her emphasis is on high-energy observations rather than radio timing.
+Next: No position is advertised. Email the researcher, say which of their recent works interests you, and ask whether they take students.
+Profile: https://openalex.org/A5086095712
+
+MORE MATCHES, NOT CHECKED YET (2)
+Want one of these checked? Ask by its number, for example "tell me more about R4".
+R4. Lorenzo Ducci
+R5. E D Barr
+
+7 weaker search matches are not ranked here.
+You can ask for more, for example "explain number 5" or "recheck number 3".
+This is general information from official pages, not legal advice. Always check the official source before applying.

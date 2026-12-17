@@ -1,0 +1,776 @@
+{
+  "disclaimer": "This is general information from official pages, not legal advice. Always check the official source before applying.",
+  "eu_wide_rules": [
+    {
+      "id": "eu-free-movement-work",
+      "applicant_category": "eu_eea_applicant",
+      "situation": "Citizen of an EU member state who wants to work or do an internship in another EU or EEA country or Switzerland.",
+      "verdict": "eligible",
+      "rule": "An EU national generally does not need a work permit to work anywhere in the EU, which on this page means the 27 EU member states plus Iceland, Liechtenstein, Norway and Switzerland.",
+      "conditions": [
+        "Liechtenstein imposes quotas that limit the number of people who can work and live there. The quotas apply to nationals of all EU countries, Norway and Iceland.",
+        "Most EU citizens do not need a permit to work in Switzerland. Swiss nationals are free to live and work in the EU.",
+        "During the first 3 months an EU national cannot be required to apply for a residence document, although some countries require reporting presence on arrival.",
+        "After 3 months the host country may require registration of residence with the relevant authority, often the town hall or local police station.",
+        "An employee registers with a valid identity card or passport and a certificate of employment or confirmation of recruitment from the employer. No other documents may be required.",
+        "After 5 continuous years of legal residence the person automatically acquires the right of permanent residence."
+      ],
+      "sources": [
+        {
+          "title": "Work permits (Your Europe)",
+          "link": "https://europa.eu/youreurope/citizens/work/work-abroad/work-permits/index_en.htm"
+        },
+        {
+          "title": "Workers - residence rights (Your Europe)",
+          "link": "https://europa.eu/youreurope/citizens/residence/residence-rights/workers/index_en.htm"
+        },
+        {
+          "title": "Registering presence after the first 3 months (Your Europe)",
+          "link": "https://europa.eu/youreurope/citizens/residence/documents-formalities/registering-residence/index_en.htm"
+        }
+      ],
+      "last_checked": "2026-12-15",
+      "notes": "The country coverage is given in the pages' tooltip on the term 'EU'. The work permits page defines it as the 27 member states plus Iceland, Liechtenstein, Norway and Switzerland. The residence rights page defines 'EU country' as the 27 member states plus Iceland, Liechtenstein and Norway (without Switzerland). The pages say EU nationals 'generally' need no work permit and do not list exceptions other than Liechtenstein. The United Kingdom is not covered. The pages do not mention internships by name. Pages last checked by the EU on 03/09/2026, 03/11/2026 and 01/07/2026."
+    }
+  ],
+  "countries": {
+    "Finland": {
+      "authority": "Finnish Immigration Service (Migri)",
+      "rules": [
+        {
+          "id": "fi-student-permit-work",
+          "applicant_category": "international_student_in_country",
+          "situation": "Holds a Finnish residence permit for studies and wants a paid internship or research job in Finland.",
+          "verdict": "eligible",
+          "rule": "A student residence permit allows paid work in any field for an average of 30 hours per week.",
+          "conditions": [
+            "The average is counted over the year (120 hours per month, or 1,560 hours per year). Some weeks may exceed 30 hours.",
+            "The hour limit does not apply to an internship or diploma work required by the degree, if it was agreed beforehand that it earns credits.",
+            "Work registered as a study internship only afterwards counts towards the 30-hour limit."
+          ],
+          "sources": [
+            {
+              "title": "Residence permit for studies",
+              "link": "https://migri.fi/en/residence-permit-application-for-studies"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The page does not mention research internships or research assistant jobs by name."
+        },
+        {
+          "id": "fi-abroad-paid-internship",
+          "applicant_category": "international_applicant_abroad",
+          "situation": "Non-EU citizen living outside Finland who is offered a paid internship in Finland.",
+          "verdict": "needs_permit",
+          "rule": "A residence permit is always required for a paid internship, and the internship cannot start before the permit is issued.",
+          "conditions": [
+            "One of these must apply: enrolled in a higher education degree programme with an internship in a matching field, or applying within 2 years of completing a higher education degree, or aged 18 to 30 and studying at a higher education institution outside Finland with an internship that matches the studies.",
+            "An employment contract with the terms of employment, and the employer's statement that the internship does not replace a job.",
+            "Pay at least at the collective agreement level, or at least 1,463 EUR gross per month in 2026 if there is no collective agreement. Grants from the home university are not counted.",
+            "The first permit must be applied for abroad, not in Finland. The applicant proves identity at a Finnish mission.",
+            "Fee of 530 EUR online or 630 EUR on paper. The permit lasts at most 18 months."
+          ],
+          "sources": [
+            {
+              "title": "Residence permit for internship",
+              "link": "https://migri.fi/en/internship"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The page gives no processing time, only a link to Migri's processing times page. The salary figure is for 2026 and changes each year."
+        },
+        {
+          "id": "fi-abroad-unpaid-short-internship",
+          "applicant_category": "international_applicant_abroad",
+          "situation": "Non-EU citizen living outside Finland who joins an unpaid training programme (such as Erasmus+) in Finland for 90 days or less.",
+          "verdict": "eligible",
+          "rule": "An unpaid intern may work without a residence permit for a maximum of 90 days when staying visa-free, with a visa, or with a residence permit from another EU member state.",
+          "conditions": [
+            "The internship must meet the requirements for an unpaid training programme, including an educational objective and a training agreement that shows how the stay is financed.",
+            "A visa may still be needed to enter Finland, depending on citizenship.",
+            "This does not cover paid internships."
+          ],
+          "sources": [
+            {
+              "title": "Residence permit for internship",
+              "link": "https://migri.fi/en/internship"
+            },
+            {
+              "title": "Visiting Finland",
+              "link": "https://migri.fi/en/visiting-finland"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": null
+        },
+        {
+          "id": "fi-eu-citizen-registration",
+          "applicant_category": "eu_eea_applicant",
+          "situation": "Citizen of an EU member state, Liechtenstein or Switzerland who comes to Finland for work or an internship.",
+          "verdict": "eligible",
+          "rule": "An EU citizen may enter Finland without a visa and stay for up to 3 months without registering. No residence permit is involved.",
+          "conditions": [
+            "For a stay of more than 3 consecutive months, the right of residence must be registered within 3 months of entry.",
+            "Registration is applied for in Finland, online or on paper, with a visit to a Migri service point. The fee is 53 EUR.",
+            "An employee's right of residence cannot be registered until the work has started.",
+            "Citizens of Denmark, Iceland, Norway and Sweden do not register with Migri. They register at the Digital and Population Data Services Agency instead."
+          ],
+          "sources": [
+            {
+              "title": "EU citizens and family members",
+              "link": "https://migri.fi/en/eu-citizen"
+            },
+            {
+              "title": "Registration of the right of residence of a citizen of an EU Member State",
+              "link": "https://migri.fi/en/registration-of-right-of-residence"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The pages read do not state in words that EU citizens may work freely. They list 'employed person' as a ground for registration."
+        },
+        {
+          "id": "fi-local-permanent-residence-permit",
+          "applicant_category": "local_student",
+          "situation": "Holder of a Finnish permanent residence permit who wants an internship or research job in Finland.",
+          "verdict": "eligible",
+          "rule": "A person with a valid permanent residence permit has an unrestricted right to work in Finland.",
+          "conditions": [
+            "The same is stated for a long-term resident's EU residence permit issued to a third-country national by Finland.",
+            "A person with an unrestricted right to work may change jobs freely without applying for a new permit."
+          ],
+          "sources": [
+            {
+              "title": "Information on working in Finland",
+              "link": "https://migri.fi/en/work-in-finland"
+            },
+            {
+              "title": "Changing jobs",
+              "link": "https://migri.fi/en/changing-jobs"
+            },
+            {
+              "title": "Permanent residence permits",
+              "link": "https://migri.fi/en/permanent-residence-permit"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The page 'Permanent residence permits' itself does not state the right to work. The statement comes from Migri's page 'Information on working in Finland'. Migri pages were read through a text-extraction tool because the site is script-rendered; the quoted wording should be re-checked on the page."
+        },
+        {
+          "id": "fi-local-finnish-citizen",
+          "applicant_category": "local_student",
+          "situation": "Finnish citizen who wants an internship or research job in Finland.",
+          "verdict": "eligible",
+          "rule": "Under the Constitution of Finland everyone has the right, under the law, to earn their livelihood by the employment, occupation or business of their choice.",
+          "conditions": [],
+          "sources": [
+            {
+              "title": "Constitution of Finland (731/1999), Ministry of Justice translation, Finlex",
+              "link": "https://www.finlex.fi/en/legislation/translations/1999/eng/731"
+            },
+            {
+              "title": "Finnish citizenship (Migri)",
+              "link": "https://migri.fi/en/finnish-citizenship"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "Migri's page 'Finnish citizenship' does not state the right to work in words. The rule is taken from section 18 of the Constitution of Finland (translation with amendments up to 817/2018, legally binding only in Finnish and Swedish), read in the PDF linked from the Finlex page. The section says 'everyone' and does not mention citizens or permits specifically."
+        }
+      ]
+    },
+    "Germany": {
+      "authority": "Federal Office for Migration and Refugees (BAMF); Federal Employment Agency; Federal Foreign Office",
+      "rules": [
+        {
+          "id": "de-student-permit-work",
+          "applicant_category": "international_student_in_country",
+          "situation": "Holds a German residence permit for studies (non-EU/EEA citizen) and wants a paid internship or research job in Germany.",
+          "verdict": "eligible",
+          "rule": "A residence permit for studies allows employment of up to 140 working days per year, and student jobs are not counted towards this limit.",
+          "conditions": [
+            "A day with no more than four hours of work counts as half a working day. Any other day counts as a full working day.",
+            "Work can instead be counted per calendar week as two and a half working days: during the semester if at most 20 hours are worked in that week, and outside the semester however the hours are spread. The method most favourable to the student is used for each week.",
+            "A voluntary internship counts as regular work, even if it is unpaid.",
+            "Working more than 140 days per year needs a permit from the immigration authority and the employment agency.",
+            "Internships prescribed in the study regulations (compulsory internships) are an exception to the 140-day rule."
+          ],
+          "sources": [
+            {
+              "title": "Au pair work, internships, voluntary service & other options (BAMF)",
+              "link": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Sonstige/sonstige-node.html"
+            },
+            {
+              "title": "Residence Act (AufenthG), official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The 140 days and the counting method come from section 16b (3) of the Residence Act. The law says 'student jobs are not counted' but does not define the term on the page read. Neither page mentions research assistant jobs by name. The BAMF page is dated 01/03/2024 and the law translation covers amendments up to 8 May 2024."
+        },
+        {
+          "id": "de-abroad-study-related-internship",
+          "applicant_category": "international_applicant_abroad",
+          "situation": "Non-EU citizen who studies at a university abroad, or graduated recently, and is offered a study-related internship in Germany.",
+          "verdict": "needs_permit",
+          "rule": "A residence title of up to six months can be issued for a study-related internship (EU Directive 2016/801), and this needs no approval from the Federal Employment Agency.",
+          "conditions": [
+            "The applicant studies at a university abroad or graduated no more than two years ago.",
+            "There is an internship agreement with an institution in Germany.",
+            "The content of the internship corresponds to the degree programme.",
+            "The host institution undertakes to cover living expenses and costs of leaving the country that public authorities might incur if the intern does not leave after the permit expires.",
+            "By law the agreement must describe the training programme, its duration, the working and supervision conditions, the working hours and the legal relationship between intern and host.",
+            "The permit is issued for the agreed duration of the internship, at most six months."
+          ],
+          "sources": [
+            {
+              "title": "Au pair work, internships, voluntary service & other options (BAMF)",
+              "link": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Sonstige/sonstige-node.html"
+            },
+            {
+              "title": "Residence Act (AufenthG), official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html"
+            },
+            {
+              "title": "Ordinance on the Employment of Foreigners (BeschV), official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_beschv/englisch_beschv.html"
+            },
+            {
+              "title": "Information sheet: Employment of foreign workers in Germany (Federal Employment Agency)",
+              "link": "https://www.arbeitsagentur.de/datei/dok_ba034925.pdf"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "Legal basis: section 16e of the Residence Act and section 15 no. 1 of the Employment Ordinance. The pages read do not state a minimum pay, a fee or a processing time. They do not describe the visa application steps."
+        },
+        {
+          "id": "de-abroad-paid-internship-general",
+          "applicant_category": "international_applicant_abroad",
+          "situation": "Non-EU/EEA/Swiss citizen living outside Germany who is offered a paid internship or job in Germany.",
+          "verdict": "needs_permit",
+          "rule": "A non-EU/EEA/Swiss national may work in Germany only with a residence permit that explicitly authorises employment, and most nationalities must apply for a work visa at a German mission before travelling.",
+          "conditions": [
+            "Citizens of Australia, Israel, Japan, Canada, South Korea, New Zealand and the USA may get the residence permit from the foreigners authority after arrival, but may not start work until they have it.",
+            "Residence for employment needs the approval of the Federal Employment Agency unless a law or ordinance exempts it.",
+            "No approval is needed for an internship done during a stay for school education or higher education studies, if it is a prescribed part of the education or demonstrably necessary to reach the educational objective.",
+            "No approval is needed for an internship in a programme funded by the European Union or by bilateral development cooperation.",
+            "No approval is needed for an internship of up to one year, arranged by mutual agreement with the Federal Employment Agency, during studies at a foreign higher education institution after the fourth semester, if it relates to the degree subject.",
+            "No approval is needed for an internship of up to one year in an international exchange programme of associations, public-law institutions or student organisations for students or graduates of foreign universities, by mutual agreement with the Federal Employment Agency."
+          ],
+          "sources": [
+            {
+              "title": "Studying and working in Germany (Federal Foreign Office)",
+              "link": "https://www.auswaertiges-amt.de/en/visa-service/229964-229964"
+            },
+            {
+              "title": "Information sheet: Employment of foreign workers in Germany (Federal Employment Agency)",
+              "link": "https://www.arbeitsagentur.de/datei/dok_ba034925.pdf"
+            },
+            {
+              "title": "Ordinance on the Employment of Foreigners (BeschV), official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_beschv/englisch_beschv.html"
+            },
+            {
+              "title": "Au pair work, internships, voluntary service & other options (BAMF)",
+              "link": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Sonstige/sonstige-node.html"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The Federal Foreign Office page is dated 29.01.2019 and does not mention internships by name. The BAMF page (01/03/2024) gives a longer list of nationalities that may enter without a visa and apply in Germany: Andorra, Australia, Canada, Israel, Japan, Republic of Korea, Monaco, New Zealand, San Marino and the USA. The Employment Agency sheet is the March 2024 version. The exemption list is from section 15 of the Employment Ordinance (translation covers amendments up to 22 December 2025)."
+        },
+        {
+          "id": "de-eu-citizen-work",
+          "applicant_category": "eu_eea_applicant",
+          "situation": "Citizen of an EU or EEA member state or Switzerland who comes to Germany for work or an internship.",
+          "verdict": "eligible",
+          "rule": "Citizens of an EU member state may take up employment in Germany without a work permit and are legally equal to German workers.",
+          "conditions": [
+            "Nationals of Iceland, Norway and Liechtenstein (EEA) also enjoy unlimited freedom of movement for workers.",
+            "Swiss citizens are treated as equal to EEA nationals under the agreement between Switzerland and the EU.",
+            "EU citizens do not need a visa to enter Germany or a residence title to stay.",
+            "A valid identity card or passport is enough for a stay of up to three months."
+          ],
+          "sources": [
+            {
+              "title": "Information sheet: Employment of foreign workers in Germany (Federal Employment Agency)",
+              "link": "https://www.arbeitsagentur.de/datei/dok_ba034925.pdf"
+            },
+            {
+              "title": "Freedom of Movement Act/EU, official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_freiz_gg_eu/englisch_freiz_gg_eu.html"
+            },
+            {
+              "title": "Studying and working in Germany (Federal Foreign Office)",
+              "link": "https://www.auswaertiges-amt.de/en/visa-service/229964-229964"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The visa and three-month statements are from section 2 of the Freedom of Movement Act/EU. Its English translation only covers amendments up to 21 December 2015, so it may be out of date. The pages read do not describe any registration step after arrival."
+        },
+        {
+          "id": "de-local-german-citizen",
+          "applicant_category": "local_student",
+          "situation": "German citizen who wants an internship or research job in Germany.",
+          "verdict": "eligible",
+          "rule": "All Germans have the right to freely choose their occupation or profession, their place of work and their place of training.",
+          "conditions": [
+            "The practice of an occupation or profession may be regulated by law.",
+            "A German within the meaning of the Basic Law is, among others, a person who holds German citizenship."
+          ],
+          "sources": [
+            {
+              "title": "Basic Law for the Federal Republic of Germany, official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "Source is Article 12 (1) and Article 116 (1) of the Basic Law (constitution), not an immigration page. It does not mention internships. The Employment Agency information sheet treats German applicants as privileged domestic workers."
+        },
+        {
+          "id": "de-local-settlement-permit",
+          "applicant_category": "local_student",
+          "situation": "Holder of a German permanent settlement permit (Niederlassungserlaubnis) who wants an internship or research job in Germany.",
+          "verdict": "eligible",
+          "rule": "The permanent settlement permit is unlimited in time and entitles the holder to pursue gainful employment.",
+          "conditions": [
+            "By law, foreigners holding a residence title may pursue an economic activity unless a law prohibits it.",
+            "Every residence title must show whether economic activity is permitted and whether any restrictions apply, so the holder should check the wording on the document.",
+            "The settlement permit may only carry an ancillary provision in cases expressly allowed by the Residence Act."
+          ],
+          "sources": [
+            {
+              "title": "Information sheet: Employment of foreign workers in Germany (Federal Employment Agency)",
+              "link": "https://www.arbeitsagentur.de/datei/dok_ba034925.pdf"
+            },
+            {
+              "title": "Residence Act (AufenthG), official English translation",
+              "link": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html"
+            },
+            {
+              "title": "Settling in Germany (BAMF)",
+              "link": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/Niederlassen/niederlassen-node.html"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The sentence on gainful employment is from the Federal Employment Agency information sheet (version March 2024). Sections 4a and 9 of the Residence Act give the legal basis. The BAMF page 'Settling in Germany' says the permit allows an indefinite stay but does not state the right to work in words."
+        }
+      ]
+    },
+    "Netherlands": {
+      "authority": "Immigration and Naturalisation Service (IND)",
+      "rules": [
+        {
+          "id": "nl-student-permit-work",
+          "applicant_category": "international_student_in_country",
+          "situation": "Holds a Dutch student residence permit (non-EU/EEA citizen) and wants a paid job, such as a research job, in the Netherlands.",
+          "verdict": "needs_permit",
+          "rule": "A student with a Dutch student residence permit may work as an employee only if the employer has a work permit (TWV) for the student.",
+          "conditions": [
+            "The student must choose: up to 16 hours a week, or full-time during June, July and August.",
+            "The employer applies for the TWV at the Employee Insurance Agency (UWV). The student does not apply.",
+            "The Netherlands Labour Authority checks the TWV and the hours. Working too much or without a TWV is reported to the IND and the employer is fined.",
+            "Work as a self-employed person needs no TWV and has no hour limit, but requires registration with the Chamber of Commerce (KvK) and paying tax."
+          ],
+          "sources": [
+            {
+              "title": "Student residence permit for university or higher professional education (IND)",
+              "link": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education"
+            },
+            {
+              "title": "What permits do foreign workers need? (Government.nl)",
+              "link": "https://www.government.nl/documents/question-and-answer/foreign-citizens-working-in-the-netherlands/what-permits-do-foreign-workers-need"
+            },
+            {
+              "title": "Work permit in the Netherlands (Business.gov.nl)",
+              "link": "https://business.gov.nl/regulations/work-permit-employees/"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The IND page shows this text only after its 'Your situation' questions are answered. It was read with the answers 'Indian' and 'already has a valid Dutch residence permit'. Page last updated 21 September 2026. Government.nl says the requirements for a work permit are less strict for students who work a maximum of 16 hours a week. The pages do not mention research assistant jobs by name."
+        },
+        {
+          "id": "nl-student-permit-traineeship",
+          "applicant_category": "international_student_in_country",
+          "situation": "Holds a Dutch student residence permit and wants to do a traineeship (internship) that is part of the study programme.",
+          "verdict": "eligible",
+          "rule": "A student may follow a traineeship if it is part of the study programme, and then no work permit (TWV) is needed.",
+          "conditions": [
+            "The traineeship must be part of the study programme.",
+            "The IND page refers to Nuffic for more information."
+          ],
+          "sources": [
+            {
+              "title": "Student residence permit for university or higher professional education (IND)",
+              "link": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The page does not say whether the traineeship may be paid, and gives no hour limit for it. An internship that is not part of the study programme is not covered by this sentence; the general employee rule (TWV, 16 hours a week or full-time in June to August) would then apply."
+        },
+        {
+          "id": "nl-abroad-internship-over-90-days",
+          "applicant_category": "international_applicant_abroad",
+          "situation": "Non-EU/EEA citizen living outside the Netherlands who is offered an internship in the Netherlands of more than 90 days.",
+          "verdict": "needs_permit",
+          "rule": "An internship of more than 90 days needs a single permit (GVVA), which combines the residence permit and the work permit.",
+          "conditions": [
+            "For university (WO) or university of applied sciences (HBO) level: the intern is enrolled in a study programme at an institution outside the Netherlands, or obtained a higher vocational or university diploma no more than 2 years ago.",
+            "There is an internship agreement with learning objectives and an internship programme, and the employer declares to be the sponsor.",
+            "The internship lasts up to 1 year at WO/HBO level (up to 6 months at secondary vocational MBO level).",
+            "The intern meets the IND general requirements and the income requirements. Personal resources such as grants are taken into account.",
+            "The employer is a company, organisation or official Dutch branch established in the Netherlands.",
+            "Depending on nationality a provisional residence permit (MVV) is also needed. The employer then applies to the IND for the MVV and the single permit together, in writing by post.",
+            "The application costs 423 EUR. The IND must decide within 60 days and asks the UWV for advice."
+          ],
+          "sources": [
+            {
+              "title": "Intern or apprentice in the Netherlands (IND)",
+              "link": "https://ind.nl/en/residence-permits/work/intern-or-apprentice-in-the-netherlands"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The IND page shows this text only after its 'Your situation' questions are answered. It was read with the answers 'Indian' and 'no Dutch residence permit'. Page last updated 4 August 2026. The fee of 423 EUR is the amount shown on that date and can change. Traineeships under an EU action programme have a separate IND page that was not read."
+        },
+        {
+          "id": "nl-abroad-work-90-days-or-less",
+          "applicant_category": "international_applicant_abroad",
+          "situation": "Non-EU/EEA citizen living outside the Netherlands who comes to work in the Netherlands for 90 days or less.",
+          "verdict": "needs_permit",
+          "rule": "For work of no more than 90 days the employer must apply for a work permit (TWV) at the UWV, and the worker must have a residence permit or a visa.",
+          "conditions": [
+            "The TWV is applied for by the employer, not by the worker.",
+            "Government.nl says the requirements for a work permit are less strict for interns and for trainees gaining work experience."
+          ],
+          "sources": [
+            {
+              "title": "Work permit in the Netherlands (Business.gov.nl)",
+              "link": "https://business.gov.nl/regulations/work-permit-employees/"
+            },
+            {
+              "title": "What permits do foreign workers need? (Government.nl)",
+              "link": "https://www.government.nl/documents/question-and-answer/foreign-citizens-working-in-the-netherlands/what-permits-do-foreign-workers-need"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "These pages describe foreign workers in general. They do not describe internships of 90 days or less in detail, and the IND intern page only covers internships of more than 90 days. Treat this as the general rule and check the UWV for the internship conditions."
+        },
+        {
+          "id": "nl-eu-citizen-work",
+          "applicant_category": "eu_eea_applicant",
+          "situation": "Citizen of an EU or EEA member state or Switzerland who comes to the Netherlands for work or an internship.",
+          "verdict": "eligible",
+          "rule": "An EU, EEA or Swiss citizen is free to work in the Netherlands, and the employer does not need a work permit (TWV).",
+          "conditions": [
+            "No residence permit is needed and there is no registration with the IND. A valid passport or ID card serves as proof of lawful residence.",
+            "A stay of up to 3 months has no additional requirements.",
+            "For a longer stay as a worker, the work must be genuine and effective: income of at least 50% of the applicable social assistance benefit, or at least 40% of a normal full working week. Other cases are assessed individually.",
+            "Anyone staying longer than 4 months should register at the local town hall (Personal Records Database, BRP)."
+          ],
+          "sources": [
+            {
+              "title": "Staying in the Netherlands as an EU, EEA or Swiss citizen (IND)",
+              "link": "https://ind.nl/en/residence-permits/eu-eea-or-swiss-citizens/staying-in-the-netherlands-as-an-eu-eea-or-swiss-citizen"
+            },
+            {
+              "title": "As a foreign worker, can I work in the Netherlands? (Government.nl)",
+              "link": "https://www.government.nl/documents/question-and-answer/foreign-citizens-working-in-the-netherlands/as-a-foreign-worker-can-i-work-in-the-netherlands"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "Government.nl lists the countries as the EU member states, Liechtenstein, Norway, Iceland and Switzerland. IND page last updated 10 July 2026."
+        },
+        {
+          "id": "nl-local-dutch-citizen",
+          "applicant_category": "local_student",
+          "situation": "Dutch citizen who wants an internship or research job in the Netherlands.",
+          "verdict": "eligible",
+          "rule": "Dutch nationals are allowed to work in the Netherlands without a work permit.",
+          "conditions": [],
+          "sources": [
+            {
+              "title": "What permits do foreign workers need? (Government.nl)",
+              "link": "https://www.government.nl/documents/question-and-answer/foreign-citizens-working-in-the-netherlands/what-permits-do-foreign-workers-need"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": "The page states this in one sentence together with EEA and Swiss nationals. It gives no further conditions."
+        },
+        {
+          "id": "nl-local-permanent-residence",
+          "applicant_category": "local_student",
+          "situation": "Holder of a Dutch permanent residence permit who wants an internship or research job in the Netherlands.",
+          "verdict": "eligible",
+          "rule": "People with a permanent regular residence permit (type II) may work in the Netherlands without restrictions, and no work permit (TWV) is required.",
+          "conditions": [
+            "The same is stated for the permanent asylum residence permit (type IV) and the residence permit for long-term EU residents (type V).",
+            "The back of the residence document shows under 'comments' whether work is allowed and whether a TWV is required."
+          ],
+          "sources": [
+            {
+              "title": "Residence document Model 2020 (IND)",
+              "link": "https://ind.nl/en/foreign-nationals-documents/residence-document-model-2020"
+            }
+          ],
+          "last_checked": "2026-12-15",
+          "notes": null
+        }
+      ]
+    }
+  },
+  "country_sources": [
+    {
+      "country": "Austria",
+      "authority": "Migration Platform of the Austrian Federal Government (migration.gv.at)",
+      "link": "https://www.migration.gv.at/en/",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Belgium",
+      "authority": "Immigration Office (IBZ, Federal Public Service Home Affairs)",
+      "link": "https://dofi.ibz.be/en",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Bulgaria",
+      "authority": "Ministry of Foreign Affairs of Bulgaria (visa information)",
+      "link": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "last_checked": "2026-12-15",
+      "notes": "The Migration Directorate site of the Ministry of Interior (mvr.bg/migration/en) could not be confirmed: it showed a bot-verification page (HTTP 403). The Ministry of Foreign Affairs visa page loaded in a browser after an automatic check.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Croatia",
+      "authority": "Ministry of the Interior of Croatia (Aliens section)",
+      "link": "https://mup.gov.hr/aliens-281621/281621",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Cyprus",
+      "authority": "Migration Department, Republic of Cyprus",
+      "link": "https://www.gov.cy/mip-md/en/",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Czechia",
+      "authority": "Ministry of Foreign Affairs of the Czech Republic (Entry & Residence)",
+      "link": "https://mzv.gov.cz/jnp/en/information_for_aliens/index.html",
+      "last_checked": "2026-12-15",
+      "notes": "The Ministry of the Interior's immigration portal for foreigners (ipc.gov.cz/en) did not answer from this network (timeout on three tries), so the Foreign Ministry page is given instead.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Denmark",
+      "authority": "New to Denmark (Danish Immigration Service and SIRI)",
+      "link": "https://www.nyidanmark.dk/en-GB",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Estonia",
+      "authority": "Police and Border Guard Board (residence permits)",
+      "link": "https://www.politsei.ee/en/instructions/applying-for-a-residence-permit",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Finland",
+      "authority": "Finnish Immigration Service (Migri)",
+      "link": "https://migri.fi/en/home",
+      "last_checked": "2026-12-15",
+      "notes": "The link redirects to https://migri.fi/en/customers.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "France",
+      "authority": "France-Visas (official visa website of the French government)",
+      "link": "https://france-visas.gouv.fr/en/web/france-visas/",
+      "last_checked": "2026-12-15",
+      "notes": "Loads in a normal browser. Automated fetches got HTTP 403.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Germany",
+      "authority": "Federal Office for Migration and Refugees (BAMF), Migration and residence",
+      "link": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/migrationaufenthalt-node.html",
+      "last_checked": "2026-12-15",
+      "notes": "Loads in a normal browser; automated fetches got HTTP 403. The federal portal make-it-in-germany.com could not be read because it showed a CAPTCHA.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Greece",
+      "authority": "Ministry of Migration and Asylum",
+      "link": "https://migration.gov.gr/en/",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Hungary",
+      "authority": "National Directorate-General for Aliens Policing (OIF)",
+      "link": "https://oif.gov.hu/en",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Iceland",
+      "authority": "Directorate of Immigration",
+      "link": "https://island.is/en/o/directorate-of-immigration",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Ireland",
+      "authority": "Citizens Information (Citizens Information Board), Moving to Ireland",
+      "link": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/",
+      "last_checked": "2026-12-15",
+      "notes": "The immigration authority's own site (Immigration Service Delivery, irishimmigration.ie) could not be confirmed: it showed a bot-verification page (HTTP 403). The link given is the state information service, not the immigration authority. Employment permits are handled by the Department of Enterprise: https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/ (loaded).",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Italy",
+      "authority": "Ministry of Foreign Affairs and International Cooperation, Visa for Italy",
+      "link": "https://vistoperitalia.esteri.it/",
+      "last_checked": "2026-12-15",
+      "notes": "The page opens in Italian; English is chosen with the ENG button. No separate working English URL was found (the /home/en address returns 404).",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Latvia",
+      "authority": "Office of Citizenship and Migration Affairs (PMLP)",
+      "link": "https://www.pmlp.gov.lv/en",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Liechtenstein",
+      "authority": "Migration and Passport Office (National Administration)",
+      "link": "https://www.llv.li/en/national-administration/migration-and-passport-office",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Lithuania",
+      "authority": "Migration Department (MIGRIS e-services portal)",
+      "link": "https://www.migracija.lt/",
+      "last_checked": "2026-12-15",
+      "notes": "The page opens in Lithuanian; English is chosen in the language menu. The address migracija.lt/en returns 'page not found', and migracija.lrv.lt/en showed a bot-verification page (HTTP 403).",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Luxembourg",
+      "authority": "Guichet.lu (Luxembourg government portal), Immigration",
+      "link": "https://guichet.public.lu/en/citoyens/immigration.html",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Malta",
+      "authority": "Identita (formerly Identity Malta)",
+      "link": "https://identita.gov.mt/",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Netherlands",
+      "authority": "Immigration and Naturalisation Service (IND)",
+      "link": "https://ind.nl/en",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Norway",
+      "authority": "Norwegian Directorate of Immigration (UDI)",
+      "link": "https://www.udi.no/en/",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Poland",
+      "authority": "Office for Foreigners (UdSC)",
+      "link": "https://www.gov.pl/web/udsc-en",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Portugal",
+      "authority": "Agency for Integration, Migration and Asylum (AIMA)",
+      "link": "https://aima.gov.pt/en",
+      "last_checked": "2026-12-15",
+      "notes": "The page loads but is mostly in Portuguese with some English labels.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Romania",
+      "authority": "General Inspectorate for Immigration (IGI)",
+      "link": "https://igi.mai.gov.ro/en/",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Slovakia",
+      "authority": "Ministry of Foreign and European Affairs of the Slovak Republic (National visa, information for foreigners)",
+      "link": "https://www.mzv.sk/en/services/information-for-foreigners/national-visa",
+      "last_checked": "2026-12-15",
+      "notes": "Residence permits are handled by the Foreign Police under the Ministry of Interior, but no working English page was found on minv.sk (the addresses tried returned 'document not found'). The Foreign Ministry page loads in a normal browser; automated fetches got HTTP 403.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Slovenia",
+      "authority": "Government of Slovenia (GOV.SI), Entry and residence",
+      "link": "https://www.gov.si/en/topics/entry-and-residence/",
+      "last_checked": "2026-12-15",
+      "notes": "The infotujci.si portal redirected its /en address to the Slovenian version.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Spain",
+      "authority": "State Secretariat for Migration (Ministry of Inclusion, Social Security and Migration)",
+      "link": "https://www.inclusion.gob.es/en/web/migraciones",
+      "last_checked": "2026-12-15",
+      "notes": "Loads in a normal browser. Automated fetches got HTTP 403.",
+      "eu_free_movement": true
+    },
+    {
+      "country": "Sweden",
+      "authority": "Swedish Migration Agency (Migrationsverket)",
+      "link": "https://www.migrationsverket.se/en.html",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "Switzerland",
+      "authority": "State Secretariat for Migration (SEM)",
+      "link": "https://www.sem.admin.ch/en",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": true
+    },
+    {
+      "country": "United Kingdom",
+      "authority": "GOV.UK, Visas and immigration (UK Visas and Immigration)",
+      "link": "https://www.gov.uk/browse/visas-immigration",
+      "last_checked": "2026-12-15",
+      "notes": null,
+      "eu_free_movement": false
+    }
+  ]
+}

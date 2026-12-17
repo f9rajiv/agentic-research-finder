@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+.DS_Store
+research_discovery/data/chroma_store/
+
+# conversations that ADK saves while the agents run
+research_discovery/.adk/
+
+.vscode/
