@@ -1,6 +1,6 @@
-# Research Opportunity Finder
+# Multi-Agent System for Research Opportunity Discovery and Eligibility Checking
 
-A multiagent system that helps a student find research internships and researchers to work with, and tells eligiblity to apply countrywise.
+A multiagent system that helps a student find research internships and researchers to work with, and checks eligiblity based on country.
 
 ## What it does
 
